@@ -1,0 +1,47 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.python/
+infinity_env/
+.pytest_cache/
+.ipynb_checkpoints/
+.wheelhouse/
+wandb/
+
+# Model weights & checkpoints
+weights/
+outputs/
+results/
+validation/
+logs/
+*.pth
+*.pt
+*.safetensors
+*.bin
+*.ckpt
+*.npz
+*.npy
+*.pkl
+*.h5
+*.tar
+*.tar.gz
+*.zip
+
+# Local datasets & generated media
+data/
+*.jpg
+*.jpeg
+*.JPEG
+*.png
+*.webp
+*.gif
+*.bmp
+*.mp4
+*.log
+
+# Editor / OS files
+.vscode/
+.DS_Store
+*.bak*
